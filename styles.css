@@ -1,9 +1,14 @@
-.d-block{
-    height:80%;
-    width: 100%;
-    object-fit: cover;
-}
+
 .card-img-top{
-    height:200px;
-    object-fit: cover;
+    height: 60%;
+}
+.d-block{ 
+    height:60%;
+} 
+.center{
+    display:flex;
+    justify-content:center;
+}
+th,td{
+    padding:20px;
 }
